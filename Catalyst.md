@@ -2,7 +2,7 @@
 
 We Are Open Co-op worked directly with 10 charities funded through the [Catalyst Discovery program](https://web.archive.org/web/20231211224338/https://www.thecatalyst.org.uk/news/103-charities-receive-national-lottery-discovery-funding). We were then able to guide a second cohort of charities in the [Catalyst Definition Programme](https://web.archive.org/web/20251117063215/https://blog.weareopen.coop/prototyping-with-purpose-catalyst-definition-phase/), and we provided advice and support for charities that won further funding through the [Catalyst Continuation Programme](https://web.archive.org/web/20250814182226/https://blog.weareopen.coop/all-good-things-come-to-an-end/). 
 
-![Catalyst logo](/catalyst_logo.png)
+![Catalyst logo](https://github.com/weareopen/clients/blob/main/assets/images/catalyst_logo.png)
 
 > “Very well facilitated, We Are Open are…open! Created a very welcoming, safe and supportive environment where people could ask any kind of question and not feel stupid.”
 > 
