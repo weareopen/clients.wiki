@@ -6,7 +6,7 @@ In 2023, we were asked to support the global Product Team with an off-site retre
 
 ## The Client
 
-[Change.org](https://change.org) is a global platform that empowers people to create change in their communities and beyond. Their mission is to build a world where no one is powerless and where creating change is a part of everyday life. With this mission, it’s no wonder that they wanted the workshops and presentations of their 2023 offsite to empower people. “On Change.org, people everywhere are starting campaigns, mobilising supporters, and working with decision makers to drive solutions.”
+[Change.org](https://web.archive.org/web/20260201192024/https://www.change.org/) is a global platform that empowers people to create change in their communities and beyond. Their mission is to build a world where no one is powerless and where creating change is a part of everyday life. With this mission, it’s no wonder that they wanted the workshops and presentations of their 2023 offsite to empower people. “On Change.org, people everywhere are starting campaigns, mobilising supporters, and working with decision makers to drive solutions.”
 
 ## Our Work
 
