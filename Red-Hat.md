@@ -16,7 +16,7 @@ Red Hat is the world’s leading provider of enterprise open source solutions, u
 
 ![Workshop slide](https://github.com/weareopen/clients/tree/main/assets/images/redhat-workshop.png)
 
-![Artwork (fire creating world)](https://github.com/weareopen/clients/tree/main/assets/images/redhat-fire.png)
+![Artwork] (fire creating world)](https://github.com/weareopen/clients/tree/main/assets/images/redhat-fire.png)
 
 -   [Read the ICA Conference report](https://web.archive.org/web/20250718193440/https://ica-it.org/pdf/Conference-Report-2019.pdf)
 -   [Cultivating Community](https://web.archive.org/web/20251117070000/https://blog.weareopen.coop/cultivating-community/): Working with the Red Hat “PnT Comms” team
