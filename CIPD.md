@@ -16,6 +16,6 @@ CIPD is a “professional body for experts in people at work.” With hubs in th
 
 |     |     |     |
 | --- | --- | --- |
-| ![Woman on the subway looking at her phone](/woman-on-the-move.png) | ![Coffee cup saying 'Training on the go'](https://github.com/weareopen/clients/blob/main/assets/images/training-on-the-go.png) | ![CIPD map](https://github.com/weareopen/clients/blob/main/assets/images/cipd-map.png) |
+| ![Woman on the subway looking at her phone](https://github.com/weareopen/clients/blob/main/assets/images/woman-on-the-move.png) | ![Coffee cup saying 'Training on the go'](https://github.com/weareopen/clients/blob/main/assets/images/training-on-the-go.png) | ![CIPD map](https://github.com/weareopen/clients/blob/main/assets/images/cipd-map.png) |
 
 ![CIPD map of membership, content, etc.](https://github.com/weareopen/clients/blob/main/assets/images/cipd-landscape.png)
