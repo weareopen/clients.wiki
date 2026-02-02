@@ -1,4 +1,4 @@
-![Venn diagram](https://github.com/weareopen/clients/blob/main/assets/images/ltc-venn.png?raw=true){width=400 height=400}
+![Venn diagram](https://github.com/weareopen/clients/blob/main/assets/images/ltc-venn.png?raw=true)
 
 # Our work
 
