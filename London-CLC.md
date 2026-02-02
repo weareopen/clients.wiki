@@ -1,6 +1,4 @@
-London CLC
-
-## THE BRIEF
+## The Brief
 
 London CLC was a long-term client of ours over the years. We’ve encouraged Thinkathon participants to envisage various situations, created and advised on courses on topics like “Fact or Fake” and “unconscious bias”, and trained their staff in multiple workshops. We loved working with them!
 
@@ -10,11 +8,11 @@ London CLC was a long-term client of ours over the years. We’ve encouraged Thi
 > 
 > Sarah Horrocks, LCLC
 
-## THE CLIENT
+## The Client
 
 London CLC is an award-winning team of expert teachers, computing and multimedia specialists, trainers, technicians, filmmakers, designers and family learning tutors. We have helped them with a number of things, including strategy, marketing, and their Lambeth Digital Champions project.
 
-## OUR WORK
+## Our Work
 
 |     |     |
 | --- | --- |
