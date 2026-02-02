@@ -1,6 +1,6 @@
 ## THE BRIEF
 
-We Are Open Co-op worked directly with 10 charities funded through the [Catalyst Discovery program](https://www.thecatalyst.org.uk/blog/103-charities-receive-national-lottery-discovery-funding). We were then able to guide a second cohort of charities in the [Catalyst Definition Programme](https://blog.weareopen.coop/prototyping-with-purpose-catalyst-definition-phase-f1ee568b3684), and we provided advice and support for charities that won further funding through the [Catalyst Continuation Programme](https://blog.weareopen.coop/all-good-things-come-to-an-end-e3d21a93da49). 
+We Are Open Co-op worked directly with 10 charities funded through the [Catalyst Discovery program](https://web.archive.org/web/20231211224338/https://www.thecatalyst.org.uk/news/103-charities-receive-national-lottery-discovery-funding). We were then able to guide a second cohort of charities in the [Catalyst Definition Programme](https://web.archive.org/web/20251117063215/https://blog.weareopen.coop/prototyping-with-purpose-catalyst-definition-phase/), and we provided advice and support for charities that won further funding through the [Catalyst Continuation Programme](https://web.archive.org/web/20250814182226/https://blog.weareopen.coop/all-good-things-come-to-an-end/). 
 
 ![Catalyst logo](/catalyst_logo.png)
 
@@ -18,20 +18,20 @@ We Are Open Co-op worked directly with 10 charities funded through the [Catalyst
 
 ## THE CLIENT
 
-[Catalyst](https://www.thecatalyst.org.uk/) is a charitable initiative incubated by the Centre for the Acceleration of Social Technology ([CAST)](https://www.wearecast.org.uk/) and connects funders with digital experts and charities who need their help.
+[Catalyst](https://web.archive.org/web/20251211064814/https://www.thecatalyst.org.uk/) is a charitable initiative incubated by the Centre for the Acceleration of Social Technology ([CAST)](https://web.archive.org/web/20260104161615/https://www.wearecast.org.uk/) and connects funders with digital experts and charities who need their help.
 
 ## OUR WORK
 
--   [Prototyping with Purpose](https://blog.weareopen.coop/prototyping-with-purpose-catalyst-definition-phase-f1ee568b3684)
--   [We’re not building “apps” – Mapping landscapes for longterm, strategic change](https://blog.weareopen.coop/were-not-building-apps-d9f58af88741)
--   [Content is King, Queen, and Everything inbetween](https://blog.weareopen.coop/content-is-king-queen-and-everything-inbetween-3c2fc4b1e19c)
--   [HOWTO: Create an Architecture of Participation for your Charity tech project](https://blog.weareopen.coop/howto-create-an-architecture-of-participation-for-your-charity-project-7c83ebdfef2f)
--   [How we helped Action West London respond to COVID-19](https://blog.weareopen.coop/how-we-helped-action-west-london-respond-to-covid-19-d2231484c636)
+-   [Prototyping with Purpose](https://web.archive.org/web/20250814172614/https://blog.weareopen.coop/prototyping-with-purpose-catalyst-definition-phase/)
+-   [We’re not building “apps” – Mapping landscapes for longterm, strategic change](https://web.archive.org/web/20251205062428/https://blog.weareopen.coop/were-not-building-apps/)
+-   [Content is King, Queen, and Everything inbetween](https://web.archive.org/web/20250814174230/https://blog.weareopen.coop/content-is-king-queen-and-everything-inbetween/)
+-   [HOWTO: Create an Architecture of Participation for your Charity tech project](https://web.archive.org/web/20251117062459/https://blog.weareopen.coop/howto-create-an-architecture-of-participation-for-your-charity-project/)
+-   [How we helped Action West London respond to COVID-19](https://web.archive.org/web/20251206160337/https://blog.weareopen.coop/how-we-helped-action-west-london-respond-to-covid-19/)
 
 |     |     |
 | --- | --- |
-| ![Content is... (king, queen, and everything inbetween)](/23-king-and-queen-and-everthing-inbetween.png) | ![Architecture of Participation](/008-architecture-of-participation.png) |
-| ![Kanban board](/009-kanban.png) | ![4 stages of engagement](/013-4-stages-of-engagement_(1).png) |
+| ![Content is... (king, queen, and everything inbetween)](https://github.com/weareopen/clients/blob/main/assets/images/23-king-and-queen-and-everthing-inbetween.png) | ![Architecture of Participation](https://github.com/weareopen/clients/blob/main/assets/images/008-architecture-of-participation.png) |
+| ![Kanban board](https://github.com/weareopen/clients/blob/main/assets/images/009-kanban.png) | ![4 stages of engagement](https://github.com/weareopen/clients/blob/main/assets/images/013-4-stages-of-engagement_(1).png) |
 
 > “We Are Open were as clever as they were time efficient, a valuable resource throughout.”
 > 
