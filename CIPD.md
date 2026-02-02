@@ -1,8 +1,8 @@
-## THE BRIEF
+## The Brief
 
 We Are Open conducted a full review of project documentation relating to CIPD’s Learning Platform project as well as stakeholder interviews. We helped to collate existing user stories, business requirements, and platform wish-lists. User journeys and digital tool requirements were extrapolated, and a gap analysis conducted to highlight areas where further research or activities on the part of CIPD would be necessary or beneficial. We produced full fledged digital transformation recommendations as well as concept screens for their new platform.
 
-![CIPD logo](/cipd-logo.png)
+![CIPD logo](https://github.com/weareopen/clients/blob/main/assets/images/cipd-logo.png)
 
 > We Are Open worked with the CIPD on our Learning and CPD solution. \[The team\] built a great rapport with the stakeholders and quickly understood the problem, the business and the wider context in which we operate. We Are Open helped us enormously to make sense of where we were and what we still needed to do in order to make progress with our project.
 > 
@@ -16,6 +16,6 @@ CIPD is a “professional body for experts in people at work.” With hubs in th
 
 |     |     |     |
 | --- | --- | --- |
-| ![Woman on the subway looking at her phone](/woman-on-the-move.png) | ![Coffee cup saying 'Training on the go'](/training-on-the-go.png) | ![CIPD map](/cipd-map.png) |
+| ![Woman on the subway looking at her phone](/woman-on-the-move.png) | ![Coffee cup saying 'Training on the go'](https://github.com/weareopen/clients/blob/main/assets/images/training-on-the-go.png) | ![CIPD map](https://github.com/weareopen/clients/blob/main/assets/images/cipd-map.png) |
 
-![CIPD map of membership, content, etc.](/cipd-landscape.png)
+![CIPD map of membership, content, etc.](https://github.com/weareopen/clients/blob/main/assets/images/cipd-landscape.png)
