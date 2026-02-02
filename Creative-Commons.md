@@ -16,7 +16,7 @@ We Are Open helped Creative Commons develop a CC Master Certificate and speciali
 
 |     |     |     |
 | --- | --- | --- |
-| ![Licensing your work: make some noise](https://github.com/weareopen/clients/blob/main/assets/images/make-some-noise-white-bk.png) | ![Video conference](/cc-video-conference.jpg) | ![Visual notes](https://github.com/weareopen/clients/blob/main/assets/images/cc-notes.jpg) |
+| ![Licensing your work: make some noise](https://github.com/weareopen/clients/blob/main/assets/images/make-some-noise-white-bk.png) | ![Video conference](https://github.com/weareopen/clients/blob/main/assets/images/cc-video-conference.jpg) | ![Visual notes](https://github.com/weareopen/clients/blob/main/assets/images/cc-notes.jpg) |
 
 ![Oblique view of visual notes](https://github.com/weareopen/clients/blob/main/assets/images/cc-notes-oblique.jpg)
 
