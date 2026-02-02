@@ -8,4 +8,4 @@ We're pleased to work with clients on complex projects that require radical coll
 
 When we start a new project, we get to know our clients using a variety of discovery techniques. Depending on the scale of the project or its complexity we might recommend a [Thinkathon](https://github.com/weareopen/AllTheThings/wiki/Misc#wtf-is-a-thinkathon) in which we seek to map the complexity of your project, organisation and context. We’ll use open approaches to provide a different, connected approach to the problems your organisation is trying to solve. We’ll design and deliver both the strategy and the tactics by working hand-in-hand with you and your colleagues. We don’t work ‘for’ you, we work **with** you.
 
-Use the navigation to the left to have a flip through some of our client work.
+Use the navigation to have a flip through some of our client work.
