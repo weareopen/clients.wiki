@@ -8,11 +8,11 @@ We Are Open conducted a full review of project documentation relating to CIPD’
 > 
 > **Sarah Corney**
 
-## THE CLIENT
+## The Client
 
 CIPD is a “professional body for experts in people at work.” With hubs in the UK, Ireland, Middle East and Asia, they’re a career partner to more than 150,000 members around the world. Learn more about CIPD.
 
-## OUR WORK
+## Our Work
 
 |     |     |     |
 | --- | --- | --- |
