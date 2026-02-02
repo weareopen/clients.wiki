@@ -1,4 +1,4 @@
-## THE BRIEF
+## The Brief
 
 In 2017, we were happy to be asked to help the Passbolt team continuing building and organising their open source community. We worked with them to reflect on their brand and communications and helped them develop a “street cred” strategy. We also set them up with a community forum and had a lot of laughs. In 2022, we’ve been asked to help with new strategies for 2023 and beyond.
 
@@ -8,11 +8,11 @@ In 2017, we were happy to be asked to help the Passbolt team continuing building
 > 
 > Kevin Muller (passbolt Founder and CEO)
 
-## THE CLIENT
+## The Client
 
 [Passbolt](https://web.archive.org/web/20260125165805/https://www.passbolt.com/) is a free, open source, self-hosted, extensible, OpenPGP password manager. They do password management for teams and have been called a “young, dynamic group of technologists who are addressing wider concerns about privacy and security through their open source software.”
 
-## OUR WORK
+## Our Work
 | ![Password management for the common team](https://github.com/weareopen/clients/blob/main/assets/images/passbolt-image.png) | ![Discourse form ](https://github.com/weareopen/clients/blob/main/assets/images/passbolt-discourse-2048x1568.png) |
 | ![Roadmap](https://github.com/weareopen/clients/blob/main/assets/images/passbolt-roadmap.png) | ![Visual thinkery](https://github.com/weareopen/clients/blob/main/assets/images/passbolt-sketches.png) |
 
