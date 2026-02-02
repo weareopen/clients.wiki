@@ -9,11 +9,10 @@ Participate has sponsored work on [Badge Wiki](https://web.archive.org/web/20250
 Participate unites community and online learning through their powerful collaboration platform. With integrated credentialing, community engagement mechanisms and a thoughtfully Participate can “empower your members and drive impact now with the support and tools to help you grow.” [Learn about Participate.](https://web.archive.org/web/20260107134519/https://www.participate.com/)
 
 ## Our Work
-| ![Cold hard credentialing vs warm fuzzy recognition](https://github.com/weareopen/clients/blob/main/assets/images/coldhardvwarmfuzzy.png) | ![KBW: helping people understand the badges landscape](https://github.com/weareopen/clients/blob/main/assets/images/kbw-signpost.png) |
-| ![Badges available in the community](https://github.com/weareopen/clients/blob/main/assets/images//kbw-badges-available.png) | ![Escher's value cycles](https://github.com/weareopen/clients/blob/main/assets/images//eschers-value-cycles.png) |
-
 |     |     |     |
 | --- | --- | --- |
+| ![Cold hard credentialing vs warm fuzzy recognition](https://github.com/weareopen/clients/blob/main/assets/images/coldhardvwarmfuzzy.png) | ![KBW: helping people understand the badges landscape](https://github.com/weareopen/clients/blob/main/assets/images/kbw-signpost.png) |
+| ![Badges available in the community](https://github.com/weareopen/clients/blob/main/assets/images//kbw-badges-available.png) | ![Escher's value cycles](https://github.com/weareopen/clients/blob/main/assets/images//eschers-value-cycles.png) |
 | ![Community as course / earning is learning](https://github.com/weareopen/clients/blob/main/assets/images/participate_learning_journey_design@2x-2048x1165.png) | ![Credential vs recognition](https://github.com/weareopen/clients/blob/main/assets/images//credential-vs-recognition.png) | ![Oh ADVOCACY right...](https://github.com/weareopen/clients/blob/main/assets/images//advocacy.png) |
 
 Originally codenamed “Keep Badges Weird”, we've now worked with the community to rename this project [Open Recognition is for Everybody](https://web.archive.org/web/20251212005500/https://badges.community/). We started this robust learning experience to help:
