@@ -2,7 +2,7 @@
 
 We Are Open joined workers.coop as it was forming and then started building courses, resources, calendars and more to help others understand the benefits of the coop economy.  
 
-![](/workers-coop-logo-black.png)
+![](https://github.com/weareopen/clients/blob/main/assets/images/workers-coop-logo-black.png)
 
 ## THE CLIENT
 
