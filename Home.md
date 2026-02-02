@@ -1,4 +1,4 @@
-![](/ltc-venn.png)
+![Venn diagram](https://github.com/weareopen/clients/blob/main/assets/images/ltc-venn.png?raw=true)
 
 # Our work
 
