@@ -2,7 +2,7 @@
 
 The Wellbeing Economy Alliance (WEAll) is on a mission that resonates with WAO’s values: shifting the economy from capital-driven to values-driven. However, when they got in touch with us, they had a problem. Their community platform was more like a ghost town than a thriving neighbourhood, and they needed our help. So we set off on a journey all about community, values, and user-centred design.
 
-![WeAll logo](https://github.com/weareopen/clients/blob/main/assets/images/weall-logo.jpeg)
+![WeAll logo](https://github.com/weareopen/clients/blob/main/assets/images/weall-logo.png)
 
 ## The Client
 
