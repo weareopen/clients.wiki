@@ -10,5 +10,7 @@ Amnesty International UK (AIUK) was looking for a knowledgeable, flexible group 
 
 ## Our Work
 
--   [Strengthening Community](https://web.archive.org/web/20251117063319/https://blog.weareopen.coop/strengthening-community/)
-
+- [Strengthening Community](https://web.archive.org/web/20251117063319/https://blog.weareopen.coop/strengthening-community/)
+- [Building Power and Making Change](https://web.archive.org/web/20260114195625/https://blog.weareopen.coop/building-power-and-making-change/)
+- [Conscious Discourse for Activists and Educators]()
+- [See all blog posts on the Amnesty International UK blog](https://web.archive.org/web/20251216141608/https://www.amnesty.org.uk/blogs/community-platform-project)
