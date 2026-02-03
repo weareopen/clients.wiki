@@ -1,8 +1,8 @@
 The following is not an exhaustive list of our clients, but those with whom we either:
 
-a) Worked with over an extended period
-b) Did awesome that we want to share
-c) Thought were super-cool
+1. Worked with over an extended period
+2. Did awesome that we want to share
+3. Thought were super-cool
 
 * [Amnesty International UK](https://github.com/weareopen/clients/wiki/Amnesty-International-UK)
 * [BBC RIC](https://github.com/weareopen/clients/wiki/BBC-RIC)
