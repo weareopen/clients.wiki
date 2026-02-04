@@ -1,7 +1,7 @@
 The following is not an exhaustive list of our clients, but those with whom we either:
 
-1. Worked with over an extended period
-2. Did awesome that we want to share
+1. Worked over an extended period
+2. Did awesome work that we want to share
 3. Thought were super-cool
 
 * [Amnesty International UK](https://github.com/weareopen/clients/wiki/Amnesty-International-UK)
