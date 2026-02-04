@@ -4,6 +4,8 @@ The following is not an exhaustive list of our clients, but those with whom we e
 2. Did awesome work that we want to share
 3. Thought were super-cool
 
+-----
+
 * [Amnesty International UK](https://github.com/weareopen/clients/wiki/Amnesty-International-UK)
 * [BBC RIC](https://github.com/weareopen/clients/wiki/BBC-RIC)
 * [Catalyst](https://github.com/weareopen/clients/wiki/Catalyst)
