@@ -11,4 +11,4 @@ The Centre for Acceleration of Social Technology (CAST) works on upscaling socia
 ## Our Work
 
 -   [Earning badges in openness](https://web.archive.org/web/20251117072710/https://blog.weareopen.coop/earning-badges-in-openness/)
--   [Creating space to learn about Open Working](https://medium.com/we-are-cast/creating-space-to-learn-about-open-working-e705cdb47617)
+-   [Creating space to learn about Open Working](https://web.archive.org/web/20260202152952/https://blog.weareopen.coop/creating-space-to-learn-about-open-working/)
