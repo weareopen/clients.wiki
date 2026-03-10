@@ -20,7 +20,8 @@ In 2017, we were happy to be asked to help the Passbolt team continuing building
 -   [The Art of Community: Cultivating Online Connections](https://web.archive.org/web/20251117074421/https://blog.weareopen.coop/the-art-of-community-cultivating-online-connections/)
 -   Ran a one-day discovery [Thinkathon](https://github.com/weareopen/AllTheThings/wiki/Misc#wtf-is-a-thinkathon) to develop personas, map audience journeys and develop a common vision
 -   Set up systems and knowledge bases
--   A communication and brand strategy
 -   Write and set up a new [knowledge base](https://web.archive.org/web/20220201135100/https://www.laurahilliger.com/techie/help-me-jekyll/) for passbolt documentation
 -   A strategy for the [open source community](https://web.archive.org/web/20230315134540/https://www.laurahilliger.com/techie/announcing-the-passbolt-community-forum/)
 -   Set up and populate a new Discourse forum
+-   A communication and brand strategy, fluid and effective communications for the open source project, aligning between messaging and strategy. 
+
