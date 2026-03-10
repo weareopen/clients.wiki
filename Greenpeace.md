@@ -41,6 +41,9 @@ PR mishaps or brand crises are pieces of a complex crisis management puzzle. For
 -   [Exploring community learning pathways](https://web.archive.org/web/20251205052246/https://blog.weareopen.coop/exploring-community-learning-pathways/)
 -   [Discovering a Multimodal Training](https://web.archive.org/web/20251117060957/https://blog.weareopen.coop/discovering-a-multimodal-training/)
 
+|     |     |     |
+| --- | --- | --- |![Critical Incident pathway](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/month-structure.png)![Critical Incident pathway](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/pathwayimage.png)![Critical Incident marketing card](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/marketing-card.png)
+
 ### Planet 4
 
 In early 2020, the Planet 4 project was at one point of maturity, having rolled out 80% of offices ٩(●ᴗ●)۶ and ready for the next push towards [the vision](https://planet4.greenpeace.org/create/design/#the-p4-concept-video) of driving people to action. Our job was to help the Planet 4 team develop an open mindset, demonstrate open leadership and empower the collaborators waiting in the wings through open engagement.
