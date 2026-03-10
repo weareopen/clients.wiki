@@ -1,6 +1,6 @@
 ## The Brief
 
-In 2017, we were happy to be asked to help the Passbolt team continuing building and organising their open source community. We worked with them to reflect on their brand and communications and helped them develop a “street cred” strategy. We also set them up with a community forum and had a lot of laughs. In 2022, we’ve been asked to help with new strategies for 2023 and beyond.
+In 2017, we were happy to be asked to help the Passbolt team continuing building and organising their open source community. We worked with them to reflect on their brand and communications and helped them develop a “street cred” strategy. We also set them up with a community forum and had a lot of laughs. In 2022, we were asked to help with new strategies for 2023 and beyond.
 
 ![Passbolt logo](https://github.com/weareopen/clients/blob/main/assets/images/passbolt-logo.png)
 
