@@ -42,7 +42,8 @@ PR mishaps or brand crises are pieces of a complex crisis management puzzle. For
 -   [Discovering a Multimodal Training](https://web.archive.org/web/20251117060957/https://blog.weareopen.coop/discovering-a-multimodal-training/)
 
 |     |     |     |
-| --- | --- | --- |![Critical Incident pathway](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/month-structure.png)![Critical Incident pathway](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/pathwayimage.png)![Critical Incident marketing card](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/marketing-card.png)
+| --- | --- | --- |
+| ![Critical Incident pathway](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/month-structure.png)! | [Critical Incident pathway](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/pathwayimage.png) | ![Critical Incident marketing card](https://github.com/weareopen/clients/blob/main/assets/docs/Greenpeace/marketing-card.png)
 
 ### Planet 4
 
