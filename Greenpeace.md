@@ -45,7 +45,7 @@ PR mishaps or brand crises are pieces of a complex crisis management puzzle. For
 
 In early 2020, the Planet 4 project was at one point of maturity, having rolled out 80% of offices ٩(●ᴗ●)۶ and ready for the next push towards [the vision](https://planet4.greenpeace.org/create/design/#the-p4-concept-video) of driving people to action. Our job was to help the Planet 4 team develop an open mindset, demonstrate open leadership and empower the collaborators waiting in the wings through open engagement.
 
-We helped that team with:
+We helped that team with [Establishing Open Principles](https://github.com/weareopen/clients/blob/main/assets/docs/GP%20WAO%20Establishing%20Open%20Principles%20with%20Planet%204.pdf):
 
 -   **Open leadership**: Serving on the project Steering Committee & helping to develop relationships with stakeholders; serving as a critical friend; advising on open project standards
 -   **Open mindset**: Modelling open behaviours; helping with coordination and team building; delivering a course on the fundamentals of open principles; designing a Day of Action strategy, agendas, and resources
