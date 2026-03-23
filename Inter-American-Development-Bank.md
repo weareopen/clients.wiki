@@ -4,7 +4,7 @@ We Are Open was involved in the ‘Digital and Alternative Credentials’ Initia
 
 ![Inter-American Development Bank logo](https://github.com/weareopen/clients/blob/main/assets/images/idb-logo.png)
 
-> After this work with We Are Open, we have been able to set a strong path for us in this field. We have also developed further materials in Spanish with their support, which is the heart of our website about digital credentials. The advising and support in the exploration of this field received from both Doug and Bryan were a crucial step for us in the right direction.
+> We (at IDB) have worked with WeAreOpen in sparking and starting a critical conversation within the organization about digital credentials. They offered us an exciting workshop involving various people from our organization, and it provided us with a framework of the important questions we need to answer in terms of purpose and design of digital credentials. Everything that we did during the two-day workshop was then documented and offered through the Open badges wiki, together with several pieces of fundamental content that we still use as an important gateway and reference to the topic. After this work with WeAreOpen, we have been able to set a strong path for us in this field. We have also developed further materials in Spanish with their support, which is the heart of our website about digital credentials. The advising and support in the exploration of this field received from both Doug and Bryan were a crucial step for us in the right direction.’
 > 
 > Stella Cavalcanti Da Silva
 
