@@ -13,6 +13,6 @@ JFF is “a \[US\] national nonprofit that drives transformation of the U.S. edu
 ## Our Work
 
 We project managed the research, designed a user research guide and are doing the groundwork. The research includes quantitative and qualitative data gathering to get a deeper understanding of experiences, challenges, and receive detailed feedback.
-
+- [Employer Recognition of Job Readiness in New Americans](https://github.com/weareopen/clients/blob/main/assets/docs/Employer-Recognition-New-Americans.pdf)
 -   [Behind the Scenes of Our New Project on Job Readiness Credentials](https://web.archive.org/web/20251117063807/https://blog.weareopen.coop/behind-the-scenes-of-our-new-project-on-job-readiness-credentials/)
 -   [Key Questions for User Research Design](https://web.archive.org/web/20251205061444/https://blog.weareopen.coop/key-questions-for-user-research-design/)
