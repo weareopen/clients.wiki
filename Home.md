@@ -16,6 +16,7 @@ The following is not an exhaustive list of our clients, but those with whom we e
 * [Friends of the Earth](https://github.com/weareopen/clients/wiki/Friends-of-the-Earth) `#activism` `#ai` `#climate` `#sustainability` `#technology`
 * [Greenpeace](https://github.com/weareopen/clients/wiki/Greenpeace) `#activism` `#community` `#digitaltransformation` `#learning` `#training`
 * [Inter-American Development Bank](https://github.com/weareopen/clients/wiki/Inter-American-Development-Bank) `#digitalcredentials` `#learning` `#training`
+* [International Rescue Committee and JFF](https://github.com/weareopen/clients/wiki/International-Rescue-Commitee-and-Jobs-for-the-Future) `#activism` `#community` `#digitaltransformation` `#learning`
 * [Julie's Bicycle](https://github.com/weareopen/clients/wiki/Julie's-Bicycle) `#digitaltransformation` `#strategy` `#technology`
 * [LocalGov Drupal](https://github.com/weareopen/clients/wiki/LocalGov-Drupal) `#community` `#strategy`
 * [London CLC](https://github.com/weareopen/clients/wiki/London-CLC) `#learning` `#technology` 
