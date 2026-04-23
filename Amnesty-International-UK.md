@@ -9,6 +9,7 @@ Amnesty International UK (AIUK) was looking for a knowledgeable, flexible group 
 [Amnesty International UK](https://web.archive.org/web/20251211064814/https://www.thecatalyst.org.uk/) is _Amnesty_. Founded in 1961, Amnesty believes in world where everyone enjoys their rights freely, is treated fairly, and lives without fear. 
 
 ## Our Work
+This project lasted over a year and a half, so there is a lot to share. We used a couple of AI tools to build us [a github pages site](https://weareopen.github.io/aiuk/index.html) that pulls together much of the documentation. Disclaimer: This site may contain errors or inconsistencies.
 
 - [Strengthening Community](https://web.archive.org/web/20251117063319/https://blog.weareopen.coop/strengthening-community/)
 - [Building Power and Making Change](https://web.archive.org/web/20260114195625/https://blog.weareopen.coop/building-power-and-making-change/)
